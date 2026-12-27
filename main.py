@@ -1,6 +1,6 @@
 import os
 
-TEXT = "I keep the ice cream at perfect temperature and you eat it standing over the sink, calling it 'portion control.'"
+TEXT = "I keep the ice cream at the perfect temperature and you eat it standing over the sink, calling it 'portion control.'"
 
 
 def write_line(out_dir, text):
